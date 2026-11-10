@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on ai-reel-generator<br>I'm learning Flask , FastAPI <br>
+I'm currently working on Learning FastAPI<br>I'm learning Flask , FastAPI <br>
 
 
 ## 🌐 Socials:
