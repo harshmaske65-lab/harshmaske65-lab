@@ -1,18 +1,56 @@
-# 💫 About Me:
-I'm currently working on Learning FastAPI<br>I'm learning Flask , FastAPI <br>
+# Harsh Maske
 
+**Backend Developer · Python & FastAPI · Databases & Cloud**
 
-## 🌐 Socials:
- [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:harshmaske65@gmail.com) 
+Building secure, modular REST APIs and diving deep into backend architecture, authentication, and relational databases.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=harshmaske65-lab&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=harshmaske65-lab&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=harshmaske65-lab&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="left">
+  <a href="mailto:harshmaske65@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Connect-0D9488?style=flat-square&logo=gmail&logoColor=white&labelColor=1E293B" alt="Email" />
+  </a>
+  <a href="https://github.com/harshmaske65-lab">
+    <img src="https://img.shields.io/badge/GitHub-Follow-0D9488?style=flat-square&logo=github&logoColor=white&labelColor=1E293B" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=harshmaske65-lab&label=Views&color=0D9488&style=flat-square&labelColor=1E293B" alt="Profile Views" />
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=harshmaske65-lab&icon=0&color=0)](https://visitcount.itsvg.in)
 
+### What I'm Working On
+
+- **Building** [`FastapiLearning`](https://github.com/harshmaske65-lab/FastapiLearning) — a modular Personal Expense Tracker API featuring JWT authentication, `bcrypt` password hashing, and user-scoped data isolation.
+- **Exploring** Flask, role-based access control (RBAC), and migrating SQLite workflows to **PostgreSQL**.
+- **Focused on** writing clean backend architecture, understanding how pieces connect under the hood, and shipping consistently.
+
+---
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,postgres,sqlite,html,css,js,aws,git,github,vscode&theme=dark&perline=6" alt="Tech Stack Icons" />
+</p>
+
+| Layer | Tools & Technologies |
+| :--- | :--- |
+| **Backend** | Python, FastAPI, Flask *(learning)*, REST APIs, JWT, `bcrypt` |
+| **Databases** | SQLite, SQLAlchemy, PostgreSQL |
+| **Frontend Basics** | HTML5, CSS3, JavaScript |
+| **Cloud & Tools** | AWS, Git, GitHub, Swagger UI, VS Code |
+
+---
+
+### GitHub Snapshot
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.shion.dev/api?username=harshmaske65-lab&show_icons=true&hide_border=true&bg_color=00000000&title_color=2DD4BF&icon_color=2DD4BF&text_color=CBD5E1&include_all_commits=false&count_private=false" alt="Harsh's GitHub Stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=harshmaske65-lab&hide_border=true&background=00000000&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+</p>
+
+<p align="left">
+  <img height="150" src="https://github-readme-stats.shion.dev/api/top-langs/?username=harshmaske65-lab&layout=compact&hide_border=true&bg_color=00000000&title_color=2DD4BF&text_color=CBD5E1&include_all_commits=false&count_private=false" alt="Most Used Languages" />
+</p>
+
+---
+
+<sub><i>Learning in public · One commit at a time</i></sub>
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
