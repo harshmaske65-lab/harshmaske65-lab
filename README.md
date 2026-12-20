@@ -1,8 +1,8 @@
 # Harsh Maske
 
-**Backend Developer · Python & FastAPI · Databases & Cloud**
+**Backend Developer · Python & FastAPI**
 
-Building secure, modular REST APIs and diving deep into backend architecture, authentication, and relational databases.
+Building modular REST APIs with FastAPI and learning backend architecture, authentication, and databases from the ground up.
 
 <p align="left">
   <a href="mailto:harshmaske65@gmail.com">
@@ -19,23 +19,23 @@ Building secure, modular REST APIs and diving deep into backend architecture, au
 ### What I'm Working On
 
 - **Building** [`FastapiLearning`](https://github.com/harshmaske65-lab/FastapiLearning) — a modular Personal Expense Tracker API featuring JWT authentication, `bcrypt` password hashing, and user-scoped data isolation.
-- **Exploring** Flask, role-based access control (RBAC), and migrating SQLite workflows to **PostgreSQL**.
-- **Focused on** writing clean backend architecture, understanding how pieces connect under the hood, and shipping consistently.
+- **Next up:** Adding role-based access control (`admin`), user profile management, and migrating from SQLite to **PostgreSQL**.
+- **Focused on:** Understanding how backend pieces connect under the hood and pushing code consistently.
 
 ---
 
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,postgres,sqlite,html,css,js,aws,git,github,vscode&theme=dark&perline=6" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,html,css,js,git,github,vscode,powershell&theme=dark&perline=5" alt="Tech Stack Icons" />
 </p>
 
 | Layer | Tools & Technologies |
 | :--- | :--- |
-| **Backend** | Python, FastAPI, Flask *(learning)*, REST APIs, JWT, `bcrypt` |
-| **Databases** | SQLite, SQLAlchemy, PostgreSQL |
+| **Backend** | Python, FastAPI, REST APIs, JWT, `bcrypt` |
+| **Databases** | SQLite, SQLAlchemy |
 | **Frontend Basics** | HTML5, CSS3, JavaScript |
-| **Cloud & Tools** | AWS, Git, GitHub, Swagger UI, VS Code |
+| **Tools & Workflow** | Git, GitHub, VS Code, PowerShell, Swagger UI, Markdown |
 
 ---
 
@@ -53,4 +53,3 @@ Building secure, modular REST APIs and diving deep into backend architecture, au
 ---
 
 <sub><i>Learning in public · One commit at a time</i></sub>
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
